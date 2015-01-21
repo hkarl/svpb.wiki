@@ -1,3 +1,11 @@
 # Besprechung 2015-02-05 
 
-* Mailing-Templates besprechen 
+* Vorstellung Grundkonzepte 
+    * Aufgabe 
+    * Meldung 
+    * Zuteilung 
+    * Leistung 
+* Offene Punkte
+    * Mailing-Templates besprechen 
+    * Mahnwesen 
+* Hinweis auf Github 
